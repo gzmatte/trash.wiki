@@ -1,5 +1,5 @@
 ## CPU
-### Ryzen 7 9800X3D 5.6ghz Overclocked
+`Ryzen 7 9800X3D 5.6ghz Overclocked`
 
 <img width="128" height="128" alt="256cpu" src="https://github.com/user-attachments/assets/8cbe528d-73e3-4017-abe4-b09c1694cc6a" />
 
