@@ -22,3 +22,9 @@
 `AORUS 1tb 7gbps Gen4`
 
 <img width="128" height="128" alt="256ssd" src="https://github.com/user-attachments/assets/dc36ff96-482c-47c0-9baa-fefa6bf3e730" />
+
+### WATERCOOLER
+`GIGABYTE GME 360 ICE`
+
+<img width="128" height="128" alt="256water" src="https://github.com/user-attachments/assets/082eaa22-0c61-4c81-8ff3-175adcc61582" />
+
