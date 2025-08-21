@@ -1,5 +1,3 @@
-
-
 ### CPU
 Ryzen 7 9800X3D 5.6ghz OC
 
