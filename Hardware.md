@@ -9,6 +9,6 @@
 <img width="128" height="128" alt="256gpu" src="https://github.com/user-attachments/assets/c8e8f555-b253-4a0b-b7d4-1243011e1cf0" />
 
 ## RAM
-`Kingston Fury 32gb 6000mhz CL32. Overclocked Manually`
+`Kingston Fury 32gb 6000mhz CL32` Overclocked Manually
 
 <img width="128" height="128" alt="256ram" src="https://github.com/user-attachments/assets/3fded0de-bfd9-403f-a465-891529e249f9" />
