@@ -1,9 +1,11 @@
 `CPU - Ryzen 7 9800X3D 5.6GHZ, overclocked`
 
 <img width="128" height="128" alt="256cpu" src="https://github.com/user-attachments/assets/8cbe528d-73e3-4017-abe4-b09c1694cc6a" />
+
 `GPU - PNY XLR8 RTX 3080 10GB, overclocked`
 
 <img width="128" height="128" alt="256gpu" src="https://github.com/user-attachments/assets/c8e8f555-b253-4a0b-b7d4-1243011e1cf0" />
+
 `RAM - KINGSTON FURY 32GB 6000MHZ CL32, overclocked manual`
 
 <img width="128" height="128" alt="256ram" src="https://github.com/user-attachments/assets/3fded0de-bfd9-403f-a465-891529e249f9" />
