@@ -28,3 +28,7 @@
 
 <img width="128" height="128" alt="256water" src="https://github.com/user-attachments/assets/082eaa22-0c61-4c81-8ff3-175adcc61582" />
 
+### PSU
+`XPG KYBER 850W 80+ GOLD`
+
+<img width="128" height="128" alt="256psu" src="https://github.com/user-attachments/assets/223592f4-1df8-4d1c-b6a9-2015111fb715" />
