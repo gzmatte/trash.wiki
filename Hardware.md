@@ -1,14 +1,14 @@
 ## CPU
 **Ryzen 7 9800X3D 5.6ghz Overclocked**
 
-<img width="128" height="128" alt="128cpu" src="https://github.com/user-attachments/assets/0fcc56ea-a735-47d9-8294-db949dfb386f" />
+<img width="256" height="256" alt="256cpu" src="https://github.com/user-attachments/assets/8cbe528d-73e3-4017-abe4-b09c1694cc6a" />
 
 ## GPU
 **PNY XLR8 RTX 3080 10gb Overclocked**
 
-<img width="128" height="128" alt="128gpu" src="https://github.com/user-attachments/assets/4ce590e8-285f-4175-834d-3da828c5eeaf" />
+<img width="256" height="256" alt="256gpu" src="https://github.com/user-attachments/assets/c8e8f555-b253-4a0b-b7d4-1243011e1cf0" />
 
 ## RAM
-### Kingston Fury 32gb 6000mhz CL32 Overclocked Manually.
+### Kingston Fury 32gb 6000mhz CL32. Overclocked Manually
 
 <img width="256" height="256" alt="256ram" src="https://github.com/user-attachments/assets/3fded0de-bfd9-403f-a465-891529e249f9" />
