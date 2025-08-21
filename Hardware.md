@@ -16,10 +16,9 @@
 ### MOBO
 `MSI B850 GAMING PLUS WIFI`
 
-
 <img width="128" height="128" alt="256mobo" src="https://github.com/user-attachments/assets/d75d999a-e870-4e73-a4e2-2529144e3031" />
 
 ### NVME
 `AORUS 1tb 7gbps Gen4`
 
-<img width="256" height="256" alt="256ssd" src="https://github.com/user-attachments/assets/dc36ff96-482c-47c0-9baa-fefa6bf3e730" />
+<img width="128" height="128" alt="256ssd" src="https://github.com/user-attachments/assets/dc36ff96-482c-47c0-9baa-fefa6bf3e730" />
