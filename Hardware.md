@@ -32,3 +32,8 @@
 `XPG KYBER 850W 80+ GOLD`
 
 <img width="128" height="128" alt="256psu" src="https://github.com/user-attachments/assets/223592f4-1df8-4d1c-b6a9-2015111fb715" />
+
+### TOWER
+`SOLARMAX CM-W950`
+
+<img width="128" height="128" alt="256tower" src="https://github.com/user-attachments/assets/82ffdd5e-6255-42cc-add6-d031b6f97c88" />
