@@ -10,3 +10,5 @@
 
 ## RAM
 **Kingston Fury 32gb 6000mhz CL32 Overclocked Manually.**
+
+<img width="256" height="256" alt="256ram" src="https://github.com/user-attachments/assets/3fded0de-bfd9-403f-a465-891529e249f9" />
